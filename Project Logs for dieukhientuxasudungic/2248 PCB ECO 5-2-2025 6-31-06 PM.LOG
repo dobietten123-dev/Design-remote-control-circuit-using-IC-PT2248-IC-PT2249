@@ -1,0 +1,7 @@
+Change Component Footprint: Designator=C1 Old Footprint=CN3 New Footprint=CN1
+Change Component Footprint: Designator=C2 Old Footprint=CN3 New Footprint=CN1
+Change component parameters: Designator = "C1" ("C1"); Footprint = "CN3"; UniqueID = "\MDMMHFBE" ("\MDMMHFBE")
+Change component parameters (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C2" ("C2"); Footprint = "CN3"; UniqueID = "\VJGIEKXZ" ("\VJGIEKXZ")
+Change component parameters (AddParameter): Name = "Value"; Value = "100pF"; VariantName = "[No Variations]"
+Added Room: Name=icpt2248

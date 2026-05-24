@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=NetLED HONG NGOAI_1 Pin=Q1-2
+Removed Pin From Net: NetName=NetLED_1 Pin=Q1-3
+Removed Member From Class: ClassName=icpt2248 Member=Q1
+Added Component: Designator=Q11(TO92-123)
+Add component (AddParameter): Name = "Value"; Value = "A1015"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC3_1 Pin=Q11-1
+Added Pin To Net: NetName=NetLED HONG NGOAI_1 Pin=Q11-2
+Added Pin To Net: NetName=NetLED_1 Pin=Q11-3
+Change Net Name : Old Net Name=NetC3_1 New Net Name=VCC
+Added Member To Class: ClassName=icpt2248 Member=Component Q11 2SA1015

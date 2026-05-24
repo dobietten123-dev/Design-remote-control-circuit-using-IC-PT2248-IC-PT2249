@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetC1_1 Pin=X?-1
+Removed Pin From Net: NetName=NetC2_1 Pin=X?-2
+Removed Member From Class: ClassName=icpt2248 Member=X?
+Added Component: Designator=X1(XT2)
+Add component (AddParameter): Name = "Value"; Value = "4Mhz"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC1_1 Pin=X1-1
+Added Pin To Net: NetName=NetC2_1 Pin=X1-2
+Added Member To Class: ClassName=icpt2248 Member=Component X1 455Mhz
+Added Room: Name=icpt2248
